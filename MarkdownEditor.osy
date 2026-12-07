@@ -1,3 +1,5 @@
+namespace Osysharp.MarkdownEditor;
+
 // Markdown@1 — the MarkdownEditor control kit (`using Osysharp.MarkdownEditor;`).
 //
 // A headless, dual-mode editor over a `Markdown` property, distributed as an ordinary kit: it is pinned, fetched and
@@ -16,19 +18,6 @@
 // The kit namespace — its public types enter scope only via `using Osysharp.MarkdownEditor;`. Note what this is NOT: the
 // `Markdown` SCALAR and its document storage are core platform, always present and never gated. This kit ships the
 // EDITOR, which is a control an app opts into.
-namespace Osysharp.MarkdownEditor;
-
-// One entry of the block menu, supplied by the app. A label and the VERB to run — together, in one shape,
-// because a real menu is a MIX: `Run` takes either an app action or one of the editor's own commands below, and an
-// app that had to hand those back in two separate lists could not put them in the order it wanted.
-//
-// PUBLIC because it is part of the kit's surface: an app builds these and hands them to `extraItems`. A top-level
-// type is INTERNAL by default here exactly as in C#, and an internal capability type stays private to the capability
-// — so without the keyword the kit exports a control whose own prop type nobody can name.
-public class MenuEntry {
-  public string Label;
-  public Action Run;
-}
 
 /// A rich markdown EDITOR over one `Markdown` property of one row — the editable counterpart to the `Markdown`
 /// ATOM, which only renders. Two modes over the same document (rich and source), section-at-a-time saves, a block

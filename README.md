@@ -108,7 +108,7 @@ repository root; a `use` of it then resolves to your local copy.
 
 | file | what it is |
 |---|---|
-| `markdown.osy` | the `control MarkdownEditor` declaration — the kit's whole public surface |
+| `MarkdownEditor.osy` | the `control MarkdownEditor` declaration — the kit's whole public surface, with `MenuEntry.osy` beside it |
 | `markdown.ts` + siblings | the shim source (Milkdown, CodeMirror 6, the section-identity map) |
 | `markdown.js` | the bundled shim, checked in — what a consumer's browser loads |
 | `temml.js` / `temml.css` | the `Math` and `MathCss` chunks — 228 KB a document of prose never pays for |
@@ -125,7 +125,7 @@ using Osysharp.Markdown;
 
 // ⚠ This example DECLARES the control inline, because a documentation example compiles on its own with no manifest
 // to carry a `use`. In your app you write `use Osysharp.MarkdownEditor@1;` instead and delete this block — the declaration
-// arrives with the kit. What follows is `markdown.osy`, trimmed to what this page uses.
+// arrives with the kit. What follows is `MarkdownEditor.osy`, trimmed to what this page uses.
 control MarkdownEditor {
   contractVersion "1.1"
   participation headless
